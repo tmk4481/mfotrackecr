@@ -1,2 +1,1 @@
-# mfotrackecr
--
+МФО Трекер — локальное PWA. Загрузите все файлы из этой папки в корень репозитория через Add file → Upload files. Затем Settings → Pages → Deploy from a branch → main → /(root) → Save. На iPhone откройте опубликованную ссылку в Safari → Поделиться → На экран «Домой». Данные хранятся локально в браузере.
